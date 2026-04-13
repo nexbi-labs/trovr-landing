@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/main.css" />
+    <title>Terms of Service | Trovr</title>
+  </head>
+  <body>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <main class="legal-shell">
+      <section class="legal-card">
+        <h1>Terms of Service</h1>
+        <p class="legal-updated">Last updated: April 13, 2026</p>
+
+        <h2>1. Acceptance</h2>
+        <p>
+          By creating an account or using Trovr, you agree to these Terms. If you do not
+          agree, do not use the service.
+        </p>
+
+        <h2>2. Account and Access</h2>
+        <p>
+          Trovr uses phone-based OTP login. You are responsible for keeping control of
+          your phone number and device. You agree to provide accurate account information.
+        </p>
+
+        <h2>3. Plans and Billing</h2>
+        <p>
+          Trovr provides Free, Pro Monthly, and Pro Lifetime plans. Paid subscriptions
+          are billed through supported payment providers including Mobile Money channels.
+          Pricing and features may be updated with advance notice.
+        </p>
+
+        <h2>4. Acceptable Use</h2>
+        <p>
+          You may not use Trovr for unlawful activity, abuse, reverse engineering,
+          unauthorized access attempts, or interference with service availability.
+        </p>
+
+        <h2>5. Data and Availability</h2>
+        <p>
+          We aim for reliable service but do not guarantee uninterrupted availability.
+          Features may evolve over time, including AI functionality and analytics modules.
+        </p>
+
+        <h2>6. Limitation of Liability</h2>
+        <p>
+          Trovr is provided on an "as is" basis. To the extent allowed by law, Trovr is
+          not liable for indirect or consequential damages related to service use.
+        </p>
+
+        <h2>7. Contact</h2>
+        <p>
+          For terms-related questions, contact the Trovr support team through the app or
+          official channels.
+        </p>
+
+        <a class="legal-back" href="/index.html">Back to home</a>
+      </section>
+    </main>
+
+    <script>
+      const canvas = document.getElementById("particle-canvas");
+      const ctx = canvas.getContext("2d");
+      const particles = [];
+
+      function resize() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+
+      function createParticles(count = 70) {
+        particles.length = 0;
+        for (let i = 0; i < count; i += 1) {
+          particles.push({
+            x: Math.random() * canvas.width,
+            y: Math.random() * canvas.height,
+            radius: Math.random() * 1.8 + 0.5,
+            vx: (Math.random() - 0.5) * 0.35,
+            vy: (Math.random() - 0.5) * 0.35,
+          });
+        }
+      }
+
+      function animate() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        for (const p of particles) {
+          p.x += p.vx;
+          p.y += p.vy;
+          if (p.x < 0 || p.x > canvas.width) p.vx *= -1;
+          if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+          ctx.fillStyle = "rgba(140, 168, 255, 0.58)";
+          ctx.fill();
+        }
+        requestAnimationFrame(animate);
+      }
+
+      resize();
+      createParticles();
+      animate();
+      window.addEventListener("resize", () => {
+        resize();
+        createParticles();
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/main.css" />
+    <title>Service Policy | Trovr</title>
+  </head>
+  <body>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <main class="legal-shell">
+      <section class="legal-card">
+        <h1>Service Policy</h1>
+        <p class="legal-updated">Last updated: April 13, 2026</p>
+
+        <h2>1. Feature Availability Policy</h2>
+        <p>
+          Trovr continually improves product capabilities. Some features are released in
+          phases and may differ by platform, plan, region, or rollout stage.
+        </p>
+
+        <h2>2. Subscription and Access Policy</h2>
+        <p>
+          Free plan limits apply. Pro Monthly and Pro Lifetime unlock additional features
+          such as expanded AI and export capabilities based on plan entitlements.
+        </p>
+
+        <h2>3. Payments and Failover Policy</h2>
+        <p>
+          Trovr may route payments through supported Mobile Money gateways. If one gateway
+          fails, the system may use fallback routing to complete payment attempts.
+        </p>
+
+        <h2>4. Notification Policy</h2>
+        <p>
+          Reminder and budget alerts are configurable by users. Delivery timing can vary
+          due to operating system or network constraints.
+        </p>
+
+        <h2>5. AI Reliability Policy</h2>
+        <p>
+          AI outputs are assistive and may contain estimation errors. Trovr provides
+          deterministic alternatives when AI systems are unavailable.
+        </p>
+
+        <h2>6. Support and Issue Resolution Policy</h2>
+        <p>
+          Trovr support reviews service-impacting issues with priority based on severity.
+          We may request account details to verify ownership before making account changes.
+        </p>
+
+        <a class="legal-back" href="/index.html">Back to home</a>
+      </section>
+    </main>
+
+    <script>
+      const canvas = document.getElementById("particle-canvas");
+      const ctx = canvas.getContext("2d");
+      const particles = [];
+
+      function resize() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+
+      function createParticles(count = 70) {
+        particles.length = 0;
+        for (let i = 0; i < count; i += 1) {
+          particles.push({
+            x: Math.random() * canvas.width,
+            y: Math.random() * canvas.height,
+            radius: Math.random() * 1.8 + 0.5,
+            vx: (Math.random() - 0.5) * 0.35,
+            vy: (Math.random() - 0.5) * 0.35,
+          });
+        }
+      }
+
+      function animate() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        for (const p of particles) {
+          p.x += p.vx;
+          p.y += p.vy;
+          if (p.x < 0 || p.x > canvas.width) p.vx *= -1;
+          if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+          ctx.fillStyle = "rgba(140, 168, 255, 0.58)";
+          ctx.fill();
+        }
+        requestAnimationFrame(animate);
+      }
+
+      resize();
+      createParticles();
+      animate();
+      window.addEventListener("resize", () => {
+        resize();
+        createParticles();
+      });
+    </script>
+  </body>
+</html>

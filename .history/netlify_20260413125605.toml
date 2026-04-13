@@ -1,0 +1,38 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/terms"
+  to = "/httml/terms.html"
+  status = 200
+
+[[redirects]]
+  from = "/privacy"
+  to = "/httml/privacy.html"
+  status = 200
+
+[[redirects]]
+  from = "/policy"
+  to = "/httml/policy.html"
+  status = 200
+
+[[redirects]]
+  from = "/terms.html"
+  to = "/httml/terms.html"
+  status = 200
+
+[[redirects]]
+  from = "/privacy.html"
+  to = "/httml/privacy.html"
+  status = 200
+
+[[redirects]]
+  from = "/policy.html"
+  to = "/httml/policy.html"
+  status = 200
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+  status = 200

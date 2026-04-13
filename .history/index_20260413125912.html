@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/main.css" />
+    <title>Trovr</title>
+  </head>
+  <body>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+    <div class="page-shell">
+      <nav class="nav reveal">
+        <div class="logo">
+          <div class="logo-icon">T</div>
+          <span class="logo-text">Trovr</span>
+        </div>
+        <div class="nav-links">
+          <a href="#features">Features</a>
+          <a href="#how">How it works</a>
+          <a href="#pricing">Pricing</a>
+        </div>
+        <button class="nav-cta" data-ios-coming>Download iOS</button>
+      </nav>
+
+      <main>
+        <section class="hero reveal">
+          <p class="hero-badge">Smart finance, built for real life</p>
+          <h1>See exactly where your <span>money goes</span></h1>
+          <p class="hero-sub">
+            Trovr gives you clean insights, AI-powered receipt capture, and
+            clear daily direction in one beautiful dashboard.
+          </p>
+          <div class="hero-actions">
+            <button class="btn-primary">Download Android</button>
+            <button class="btn-secondary" data-ios-coming>Download iOS</button>
+          </div>
+
+          <div class="phone-card reveal-delay">
+            <div class="phone-head">
+              <span>Today</span>
+              <span>12:42</span>
+            </div>
+            <h3>Total Spending</h3>
+            <h2>2,190,000 XAF</h2>
+            <p class="trend">12% lower than last month</p>
+            <div class="stats-row">
+              <div>
+                <p>Income</p>
+                <strong>3.2M</strong>
+              </div>
+              <div>
+                <p>Savings</p>
+                <strong>1.01M</strong>
+              </div>
+              <div>
+                <p>Budget</p>
+                <strong>68%</strong>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section reveal" id="features">
+          <p class="section-label">Core Features</p>
+          <h2>Most valuable capabilities for daily money control</h2>
+          <div class="cards">
+            <article class="card reveal-delay">
+              <h3>Fast Core Tracking</h3>
+              <p>
+                Manual expense and income logging with payment method tags and
+                multi-currency support (XAF, EUR, USD).
+              </p>
+            </article>
+            <article class="card reveal-delay">
+              <h3>AI Receipt Intelligence</h3>
+              <p>
+                Camera scan or PDF upload with AI extraction for merchant, date,
+                amount, and line items, then auto-link to expenses.
+              </p>
+            </article>
+            <article class="card reveal-delay">
+              <h3>Bilingual AI Insights</h3>
+              <p>
+                Ask finance questions in French or English, with deterministic
+                fallback when AI is unavailable.
+              </p>
+            </article>
+            <article class="card reveal-delay">
+              <h3>Budget Guardrails</h3>
+              <p>
+                Weekly and monthly targets, category limits, and automatic
+                budget alerts at 80% and 100% usage.
+              </p>
+            </article>
+            <article class="card reveal-delay">
+              <h3>Reports and Export</h3>
+              <p>
+                Weekly digests and monthly summaries with one-click PDF and
+                Excel exports for clean reporting.
+              </p>
+            </article>
+            <article class="card reveal-delay">
+              <h3>Secure Access and Payments</h3>
+              <p>
+                OTP phone login, free and Pro plans, plus MTN and Orange Money
+                checkout with gateway failover.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section reveal" id="how">
+          <p class="section-label">How it works</p>
+          <h2>From install to insight in minutes</h2>
+          <div class="steps">
+            <article>
+              <span>01</span>
+              <h3>Install and onboard</h3>
+              <p>
+                Create your workspace and choose your monthly tracking targets.
+              </p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Track or scan</h3>
+              <p>
+                Add expenses manually or with AI capture for instant structured
+                data.
+              </p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Review and improve</h3>
+              <p>
+                Use dashboards to cut waste, improve saving rate, and stay
+                intentional.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section reveal" id="pricing">
+          <p class="section-label">Pricing</p>
+          <h2>Simple plans for focused teams</h2>
+          <div class="pricing">
+            <article class="price-card">
+              <h3>Starter</h3>
+              <p class="price">0 XAF</p>
+              <p>Core tracking and weekly analytics.</p>
+            </article>
+            <article class="price-card featured">
+              <h3>Pro</h3>
+              <p class="price">2,000 XAF/mo</p>
+              <p>Unlimited AI scans, advanced insights, and export tools.</p>
+            </article>
+            <article class="price-card">
+              <h3>Lifetime</h3>
+              <p class="price">9,900 XAF once</p>
+              <p>Everything in Pro with one-time payment.</p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <section class="cta reveal">
+        <h2>Ready to track with precision?</h2>
+        <p>Start with Android now. iOS access is on the way.</p>
+        <div class="hero-actions">
+          <button class="btn-primary">Download Android</button>
+          <button class="btn-secondary" data-ios-coming>Download iOS</button>
+        </div>
+      </section>
+
+      <footer class="footer reveal">
+        <p>© 2026 Trovr</p>
+        <div>
+          <a href="/httml/privacy.html">Privacy</a>
+          <a href="/httml/terms.html">Terms</a>
+          <a href="/httml/policy.html">Policy</a>
+        </div>
+      </footer>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite">
+      iOS app is coming soon.
+    </div>
+
+    <script>
+      const revealObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12 },
+      );
+
+      document
+        .querySelectorAll(".reveal")
+        .forEach((el) => revealObserver.observe(el));
+
+      const toast = document.getElementById("toast");
+      let toastTimer;
+
+      document.querySelectorAll("[data-ios-coming]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          toast.classList.add("show");
+          clearTimeout(toastTimer);
+          toastTimer = setTimeout(() => toast.classList.remove("show"), 2200);
+        });
+      });
+
+      const canvas = document.getElementById("particle-canvas");
+      const ctx = canvas.getContext("2d");
+      const particles = [];
+      const count = 90;
+
+      function resize() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+
+      function createParticles() {
+        particles.length = 0;
+        for (let i = 0; i < count; i += 1) {
+          particles.push({
+            x: Math.random() * canvas.width,
+            y: Math.random() * canvas.height,
+            radius: Math.random() * 1.8 + 0.6,
+            vx: (Math.random() - 0.5) * 0.4,
+            vy: (Math.random() - 0.5) * 0.4,
+          });
+        }
+      }
+
+      function drawParticles() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        for (let i = 0; i < particles.length; i += 1) {
+          const p = particles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+
+          if (p.x < 0 || p.x > canvas.width) p.vx *= -1;
+          if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
+
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+          ctx.fillStyle = "rgba(140, 168, 255, 0.65)";
+          ctx.fill();
+        }
+
+        for (let i = 0; i < particles.length; i += 1) {
+          for (let j = i + 1; j < particles.length; j += 1) {
+            const a = particles[i];
+            const b = particles[j];
+            const dx = a.x - b.x;
+            const dy = a.y - b.y;
+            const dist = Math.sqrt(dx * dx + dy * dy);
+            if (dist < 110) {
+              ctx.beginPath();
+              ctx.moveTo(a.x, a.y);
+              ctx.lineTo(b.x, b.y);
+              ctx.strokeStyle = `rgba(96, 124, 230, ${0.22 - dist / 520})`;
+              ctx.lineWidth = 1;
+              ctx.stroke();
+            }
+          }
+        }
+
+        requestAnimationFrame(drawParticles);
+      }
+
+      resize();
+      createParticles();
+      drawParticles();
+
+      window.addEventListener("resize", () => {
+        resize();
+        createParticles();
+      });
+    </script>
+  </body>
+</html>
